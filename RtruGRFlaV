@@ -1,0 +1,13 @@
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+shapes = ['circle', 'square', 'triangle', 'rectangle']
+numbers = [1, 2, 3, 4, 5]
+
+random_color = random.choice(colors)
+random_shape = random.choice(shapes)
+random_number = random.choice(numbers)
+
+print(f"The random color is: {random_color}")
+print(f"The random shape is: {random_shape}")
+print(f"The random number is: {random_number}")
